@@ -1,0 +1,13 @@
+node_modules/
+.next/ # Next.js 建置資料夾都唔使 commit
+.env.local # 如果有環境變數
+node_modules/
+.next/
+.env.local
+node_modules/
+.next/
+.env.local
+dist/ # 如果有 build 資料夾
+node_modules/
+.next/
+.env.local
